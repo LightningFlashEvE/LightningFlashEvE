@@ -10,7 +10,6 @@
 <p align="center">
   <a href="#selected-work">代表作品 / Work</a> &nbsp; · &nbsp;
   <a href="#project-index">更多项目 / Projects</a> &nbsp; · &nbsp;
-  <a href="#private-work">私有项目 / Private</a> &nbsp; · &nbsp;
   <a href="#toolkit">技术能力 / Toolkit</a>
 </p>
 
@@ -27,10 +26,17 @@ I build AI hardware and connected systems — bringing electronics, firmware, ap
 <a id="selected-work"></a>
 ## 01 / Selected Work · 代表作品
 
-公开技术案例：[架构图、数据流、选型与工程复盘 / Case Studies](https://github.com/LightningFlashEvE/case-studies)。InkSeat、拾音和双路采集入口指向公开案例，源码保持私有。
+### 念 · Nian — 个人语音记忆助理 / Personal Voice Memory Assistant
 
-四个方向，一条完整的工程链路。<br>
-Four perspectives on building connected, intelligent systems.
+把日常语音整理成可检索的记忆。录音转写后形成笔记和记忆，问询时可以回查相关原文和出处。项目涵盖移动 App 与配套的 Nian-DevKit，开发套件负责设备固件与通信协议。
+
+Nian turns everyday recordings into searchable notes and memories, with answers that link back to the relevant source material. The project includes a mobile app and Nian-DevKit for device firmware and communication protocols.
+
+[架构 / Architecture](https://github.com/LightningFlashEvE/case-studies/blob/main/nian/architecture.md) · [数据流 / Data flow](https://github.com/LightningFlashEvE/case-studies/blob/main/nian/data-flow.md) · [工程复盘 / Engineering lessons](https://github.com/LightningFlashEvE/case-studies/blob/main/nian/lessons.md)
+
+### 其他代表作品 / More Selected Work
+
+[查看全部公开工程案例 / Browse all public case studies](https://github.com/LightningFlashEvE/case-studies)
 
 <table>
 <tr>
@@ -91,23 +97,8 @@ Four perspectives on building connected, intelligent systems.
 
 <br>
 
-<a id="private-work"></a>
-## 03 / Private Work · 私有项目
-
-**念 · Nian — AI 语音记忆助理 / AI Voice Memory Assistant**<br>
-围绕本地存储、语音转写、自动记忆与带出处问询，探索从日常语音到可检索个人记忆的体验。<br>
-An AI voice memory assistant exploring local storage, transcription, automatic memory organization, and answers grounded in recorded sources.
-
-**Nian-DevKit — 念硬件开发套件 / Hardware DevKit**<br>
-为念配套的设备固件与通信协议，独立于手机 App 维护。<br>
-Device firmware and communication protocols for Nian, maintained separately from the mobile application.
-
-*以上两个项目保持私有，此处仅展示项目概述。 / These two repositories remain private; only brief project overviews are shared here.*
-
-<br>
-
 <a id="toolkit"></a>
-## 04 / Engineering Toolkit · 技术能力
+## 03 / Engineering Toolkit · 技术能力
 
 **Electronics → Firmware → Connectivity → Applications & AI → Deployment**
 
@@ -126,7 +117,7 @@ Device firmware and communication protocols for Nian, maintained separately from
 
 <br>
 
-## 05 / Let's Build · 合作交流
+## 04 / Let's Build · 合作交流
 
 **AI 硬件 MVP · 智能设备 · 工业自动化 · 软硬件一体化原型**
 
