@@ -34,6 +34,14 @@ Nian turns everyday recordings into searchable notes and memories, with answers 
 
 [架构 / Architecture](https://github.com/LightningFlashEvE/case-studies/blob/main/nian/architecture.md) · [数据流 / Data flow](https://github.com/LightningFlashEvE/case-studies/blob/main/nian/data-flow.md) · [工程复盘 / Engineering lessons](https://github.com/LightningFlashEvE/case-studies/blob/main/nian/lessons.md)
 
+### MultiPad · 效率键盘 / Programmable Keypad
+
+一块带 8 个可编程按键、3 个旋钮、1 块彩屏和 2 块 OLED 的桌面键盘。工作模式支持多层快捷键和电脑性能监测，养宠模式在 STM32 固件上运行桌宠，可通过 USB 在 Windows 软件里配置和互动。
+
+A desktop keypad with eight programmable keys, three rotary encoders, one color display, and two OLEDs. Work mode supports layered shortcuts and PC performance monitoring. Pet mode runs on the STM32 firmware and can be configured and controlled from the Windows app over USB.
+
+[查看源码与使用说明 / Source and guide](https://github.com/LightningFlashEvE/MultiPad)
+
 ### 其他代表作品 / More Selected Work
 
 [查看全部公开工程案例 / Browse all public case studies](https://github.com/LightningFlashEvE/case-studies)
