@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="300"
+     viewBox="0 0 440 300" fill="none" role="img" aria-labelledby="title">
+<title id="title">Nian</title>
+<style>
+  :root { --paper:#dff2ed;--grid:#bdddd7;--ink:#19212a; }
+  @media (prefers-color-scheme:dark) { :root { --paper:#172f32;--grid:#305253;--ink:#f8f8f6; } }
+</style>
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.25" fill="var(--grid)"/>
+  </pattern>
+  <linearGradient id="metal" x2=".35" y2="1">
+    <stop stop-color="#555f69"/><stop offset="1" stop-color="#1c222a"/>
+  </linearGradient>
+  <linearGradient id="copper" x2=".65" y2="1">
+    <stop stop-color="#ffb152"/><stop offset=".5" stop-color="#ff7b36"/><stop offset="1" stop-color="#ff5426"/>
+  </linearGradient>
+  <filter id="blur" x="-50%" y="-100%" width="200%" height="300%">
+    <feGaussianBlur stdDeviation="7"/>
+  </filter>
+  <clipPath id="edge"><rect width="440" height="300" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#edge)" stroke-linejoin="round" stroke-linecap="round">
+<rect width="440" height="300" fill="var(--paper)"/>
+<rect width="440" height="300" fill="url(#dots)"/>
+
+<g transform="translate(220 113) scale(.94) rotate(-9)">
+  <rect x="-124" y="-39" width="251" height="137" rx="32" fill="#102e32" filter="url(#blur)" opacity=".32"/>
+  <rect x="-128" y="-70" width="256" height="157" rx="30" fill="#697b83"/>
+  <rect x="-128" y="-76" width="256" height="157" rx="30" fill="#acbdbd"/>
+  <rect x="-128" y="-81" width="256" height="157" rx="30" fill="#f6f6ee" stroke="#fff" stroke-width="2"/>
+  <rect x="-114" y="-67" width="228" height="95" rx="19" fill="#202c34"/>
+  <g transform="translate(0 -19)">
+    <path d="M-96 -4v8" stroke="#82e5cb" stroke-width="4.5"/>
+<path d="M-88 -9v18" stroke="#82e5cb" stroke-width="4.5"/>
+<path d="M-80 -18v36" stroke="#82e5cb" stroke-width="4.5"/>
+<path d="M-72 -10v20" stroke="#82e5cb" stroke-width="4.5"/>
+<path d="M-64 -5v10" stroke="#82e5cb" stroke-width="4.5"/>
+<path d="M-56 -13v26" stroke="#82e5cb" stroke-width="4.5"/>
+<path d="M-48 -32v64" stroke="#82e5cb" stroke-width="4.5"/>
+<path d="M-40 -23v46" stroke="#82e5cb" stroke-width="4.5"/>
+<path d="M-32 -12v24" stroke="#82e5cb" stroke-width="4.5"/>
+<path d="M-24 -18v36" stroke="#82e5cb" stroke-width="4.5"/>
+<path d="M-16 -8v16" stroke="#82e5cb" stroke-width="4.5"/>
+<path d="M-8 -5v10" stroke="#82e5cb" stroke-width="4.5"/>
+<path d="M0 -14v28" stroke="#82e5cb" stroke-width="4.5"/>
+<path d="M8 -24v48" stroke="#82e5cb" stroke-width="4.5"/>
+<path d="M16 -35v70" stroke="#82e5cb" stroke-width="4.5"/>
+<path d="M24 -22v44" stroke="#627881" stroke-width="4.5"/>
+<path d="M32 -9v18" stroke="#627881" stroke-width="4.5"/>
+<path d="M40 -13v26" stroke="#627881" stroke-width="4.5"/>
+<path d="M48 -5v10" stroke="#627881" stroke-width="4.5"/>
+<path d="M56 -8v16" stroke="#627881" stroke-width="4.5"/>
+<path d="M64 -20v40" stroke="#627881" stroke-width="4.5"/>
+<path d="M72 -16v32" stroke="#627881" stroke-width="4.5"/>
+<path d="M80 -9v18" stroke="#627881" stroke-width="4.5"/>
+<path d="M88 -4v8" stroke="#627881" stroke-width="4.5"/>
+<path d="M96 -8v16" stroke="#627881" stroke-width="4.5"/>
+    <path d="M23 -40v80" stroke="#ff8a4a" stroke-width="3"/>
+    <path d="M16 -42h14l-7 10z" fill="#ff8a4a"/>
+  </g>
+  <circle cx="-90" cy="52" r="14" fill="#c2cdca"/>
+  <circle cx="-90" cy="50" r="13" fill="#fa6535"/>
+  <path d="M-44 44v13m8 -13v13m8 -13v13m8 -13v13m8 -13v13m8 -13v13m8 -13v13m8 -13v13m8 -13v13m8 -13v13m8 -13v13m8 -13v13"
+        stroke="#53646b" stroke-width="3.5"/>
+  <circle cx="90" cy="51" r="15" fill="#283741"/>
+  <path d="M86 44l11 7 -11 7z" fill="#c6fff1"/>
+</g>
+<text x="24" y="271" fill="var(--ink)" font-family="Arial, Helvetica, sans-serif" font-size="41" font-weight="700" letter-spacing="-1.4">Nian</text>
+<path d="M386 268l27 -27m-23 0h23v23" stroke="var(--ink)" stroke-width="4"/>
+</g>
+</svg>

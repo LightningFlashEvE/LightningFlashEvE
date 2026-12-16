@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="300"
+     viewBox="0 0 440 300" fill="none" role="img" aria-labelledby="title">
+<title id="title">MultiPad</title>
+<style>
+  :root { --paper:#e8e9fa;--grid:#cbd0ed;--ink:#19212a; }
+  @media (prefers-color-scheme:dark) { :root { --paper:#24263c;--grid:#434966;--ink:#f8f8f6; } }
+</style>
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.25" fill="var(--grid)"/>
+  </pattern>
+  <linearGradient id="metal" x2=".35" y2="1">
+    <stop stop-color="#555f69"/><stop offset="1" stop-color="#1c222a"/>
+  </linearGradient>
+  <linearGradient id="copper" x2=".65" y2="1">
+    <stop stop-color="#ffb152"/><stop offset=".5" stop-color="#ff7b36"/><stop offset="1" stop-color="#ff5426"/>
+  </linearGradient>
+  <filter id="blur" x="-50%" y="-100%" width="200%" height="300%">
+    <feGaussianBlur stdDeviation="7"/>
+  </filter>
+  <clipPath id="edge"><rect width="440" height="300" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#edge)" stroke-linejoin="round" stroke-linecap="round">
+<rect width="440" height="300" fill="var(--paper)"/>
+<rect width="440" height="300" fill="url(#dots)"/>
+
+<g transform="translate(220 115) scale(.94) rotate(-9)">
+  <rect x="-122" y="-58" width="254" height="155" rx="26" fill="#101522" opacity=".35" filter="url(#blur)"/>
+  <rect x="-132" y="-74" width="264" height="161" rx="26" fill="#4e596d"/>
+  <rect x="-132" y="-81" width="264" height="161" rx="26" fill="#939daf"/>
+  <rect x="-132" y="-87" width="264" height="161" rx="26" fill="#ced3dd" stroke="#f6f8fb" stroke-width="2"/>
+  <rect x="-80" y="-75" width="91" height="54" rx="6" fill="#1e2532"/>
+  <rect x="-76" y="-71" width="83" height="46" rx="4" fill="#ffd0a1"/>
+  <path d="M-76 -38H7v13h-83z" fill="#e6a975"/>
+  <ellipse cx="-37" cy="-33" rx="24" ry="4" fill="#ad7254"/>
+  <g stroke="#403339" stroke-width="2">
+    <path d="M-57 -46c0 -17 37 -17 37 0v6q0 8 -19 7q-18 0 -18 -7z" fill="#fff8ef"/>
+    <path d="M-51 -55c-11 -1 -16 17 -10 17s8 -12 10 -17zm25 0c11 -1 16 17 10 17s-8 -12 -10 -17z" fill="#f5e6df"/>
+    <path d="M-45 -47v3m13 -3v3m-8 2h3"/>
+  </g>
+  <rect x="18" y="-73" width="47" height="46" rx="6" fill="#1d2732"/>
+  <rect x="72" y="-73" width="47" height="46" rx="6" fill="#1d2732"/>
+  <path d="M27 -60h29m-29 9h17m-17 9h24M82 -60h15m-15 9h24m-24 9h28" stroke="#b1eff7" stroke-width="4"/>
+  <g transform="translate(-117 -8)">
+  <rect width="37" height="33" rx="7" fill="#131820"/>
+  <rect y="-5" width="37" height="32" rx="7" fill="url(#copper)"/>
+  <path d="M7 -3h23" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M15 11h7" stroke="#fffbeb" stroke-width="3"/>
+</g><g transform="translate(-117 30)">
+  <rect width="37" height="33" rx="7" fill="#131820"/>
+  <rect y="-5" width="37" height="32" rx="7" fill="url(#metal)"/>
+  <path d="M7 -3h23" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M15 11h7" stroke="#fffbeb" stroke-width="3"/>
+</g><g transform="translate(-74 -8)">
+  <rect width="37" height="33" rx="7" fill="#131820"/>
+  <rect y="-5" width="37" height="32" rx="7" fill="url(#metal)"/>
+  <path d="M7 -3h23" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M15 11h7" stroke="#fffbeb" stroke-width="3"/>
+</g><g transform="translate(-74 30)">
+  <rect width="37" height="33" rx="7" fill="#131820"/>
+  <rect y="-5" width="37" height="32" rx="7" fill="url(#metal)"/>
+  <path d="M7 -3h23" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M15 11h7" stroke="#fffbeb" stroke-width="3"/>
+</g><g transform="translate(-31 -8)">
+  <rect width="37" height="33" rx="7" fill="#131820"/>
+  <rect y="-5" width="37" height="32" rx="7" fill="url(#metal)"/>
+  <path d="M7 -3h23" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M15 11h7" stroke="#fffbeb" stroke-width="3"/>
+</g><g transform="translate(-31 30)">
+  <rect width="37" height="33" rx="7" fill="#131820"/>
+  <rect y="-5" width="37" height="32" rx="7" fill="url(#metal)"/>
+  <path d="M7 -3h23" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M15 11h7" stroke="#fffbeb" stroke-width="3"/>
+</g><g transform="translate(12 -8)">
+  <rect width="37" height="33" rx="7" fill="#131820"/>
+  <rect y="-5" width="37" height="32" rx="7" fill="url(#metal)"/>
+  <path d="M7 -3h23" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M15 11h7" stroke="#fffbeb" stroke-width="3"/>
+</g><g transform="translate(12 30)">
+  <rect width="37" height="33" rx="7" fill="#131820"/>
+  <rect y="-5" width="37" height="32" rx="7" fill="url(#metal)"/>
+  <path d="M7 -3h23" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M15 11h7" stroke="#fffbeb" stroke-width="3"/>
+</g>
+  <g transform="translate(-102 -60)">
+  <circle cy="5" r="15" fill="#191f27"/>
+  <circle r="14" fill="url(#metal)" stroke="#69747d" stroke-width="2"/>
+  <path d="M0 -12v7" stroke="#ff9351" stroke-width="3"/>
+</g><g transform="translate(-102 -30)">
+  <circle cy="5" r="15" fill="#191f27"/>
+  <circle r="14" fill="url(#metal)" stroke="#69747d" stroke-width="2"/>
+  <path d="M0 -12v7" stroke="#ff9351" stroke-width="3"/>
+</g><g transform="translate(86 26)">
+  <circle cy="5" r="34" fill="#191f27"/>
+  <circle r="33" fill="url(#metal)" stroke="#69747d" stroke-width="2"/>
+  <path d="M0 -31v16" stroke="#ff9351" stroke-width="3"/>
+</g>
+</g>
+<text x="24" y="271" fill="var(--ink)" font-family="Arial, Helvetica, sans-serif" font-size="41" font-weight="700" letter-spacing="-1.4">MultiPad</text>
+<path d="M386 268l27 -27m-23 0h23v23" stroke="var(--ink)" stroke-width="4"/>
+</g>
+</svg>

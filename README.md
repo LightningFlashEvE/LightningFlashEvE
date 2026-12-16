@@ -1,141 +1,63 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Wright — AI Hardware & Embedded Systems Engineer. From idea to a working system.">
-</p>
+<img src="assets/hero.svg" width="100%" alt="Wright · AI 硬件与嵌入式系统工程师">
 
 <p align="center">
-  <b>AI 硬件 · 嵌入式系统 · 软硬件全栈</b><br>
-  AI Hardware &amp; Embedded Systems Engineer · MVP Builder
+  <b>简体中文</b> / <a href="https://github.com/LightningFlashEvE/LightningFlashEvE/blob/main/README.en.md">English</a>
+  · <a href="#更多项目">更多项目</a>
+  · <a href="https://github.com/LightningFlashEvE/case-studies">工程复盘</a>
 </p>
+
+我是 **Wright**。我设计电路、写固件，也开发配套的 AI 应用。最近，我把和多个 AI 一起维护代码库的经验整理成了一套项目模板。
 
 <p align="center">
-  <a href="#selected-work">代表作品 / Work</a> &nbsp; · &nbsp;
-  <a href="#project-index">更多项目 / Projects</a> &nbsp; · &nbsp;
-  <a href="#toolkit">技术能力 / Toolkit</a>
+  <a href="https://github.com/LightningFlashEvE/AI-Engineering-Template"><img width="32%" src="assets/engineering.svg" alt="AI Engineering Template · 查看多智能体协作模板"></a>
+  <a href="https://github.com/LightningFlashEvE/case-studies/blob/main/nian/architecture.md"><img width="32%" src="assets/nian.svg" alt="念 Nian · 查看语音记忆架构"></a>
+  <a href="https://github.com/LightningFlashEvE/MultiPad"><img width="32%" src="assets/multipad.svg" alt="MultiPad · 查看效率键盘源码和使用说明"></a>
 </p>
 
-<br>
+### [AI Engineering Template](https://github.com/LightningFlashEvE/AI-Engineering-Template) · 多智能体协作
 
-**从电路与固件，到 AI 与应用，把想法做成完整系统。**
+固件和 App 可以在独立的 Git 工作树里并行开发。每个模块同一时间只让一个 AI 写代码，其他 AI 负责只读审查。合并和发布由人决定。
 
-我专注于 AI 硬件、边缘计算与工业自动化，连接电子电路、设备通信、应用软件和部署，构建可以运行、测试和展示的产品原型。
+[接入已有项目](https://github.com/LightningFlashEvE/AI-Engineering-Template/blob/main/BOOTSTRAP.md) · [版本记录（英文）](https://github.com/LightningFlashEvE/AI-Engineering-Template/blob/main/CHANGELOG.md)
 
-I build AI hardware and connected systems — bringing electronics, firmware, applications, and deployment together into prototypes you can test and demonstrate.
+### [念 · Nian](https://github.com/LightningFlashEvE/case-studies/blob/main/nian/architecture.md) · 能回查原话的语音记忆助理
 
-<br>
+“上次说周三交材料，后来改到哪天了？”念把手机或外接设备的录音整理成可检索的笔记。遇到计划变更，可以顺着回答里的出处回到对应时间的转写原文，核对两次说法。
 
-<a id="selected-work"></a>
-## 01 / Selected Work · 代表作品
+[系统架构](https://github.com/LightningFlashEvE/case-studies/blob/main/nian/architecture.md) · [从录音到回答](https://github.com/LightningFlashEvE/case-studies/blob/main/nian/data-flow.md) · [技术选型](https://github.com/LightningFlashEvE/case-studies/blob/main/nian/trade-offs.md) · [工程复盘](https://github.com/LightningFlashEvE/case-studies/blob/main/nian/lessons.md)
 
-### 念 · Nian — 个人语音记忆助理 / Personal Voice Memory Assistant
+### [MultiPad](https://github.com/LightningFlashEvE/MultiPad) · 键盘里住着一只垂耳兔
 
-把日常语音整理成可检索的记忆。录音转写后形成笔记和记忆，问询时可以回查相关原文和出处。项目涵盖移动 App 与配套的 Nian-DevKit，开发套件负责设备固件与通信协议。
+平时用八个按键和三个旋钮执行快捷操作，切到养宠模式，按键可以投喂，按住大旋钮转动就能摸兔头。兔子在 STM32 上跑，推球时连灯下的影子都会跟着动。Windows 应用通过 USB 配置键盘，还能接入 AI 编排动作。
 
-Nian turns everyday recordings into searchable notes and memories, with answers that link back to the relevant source material. The project includes a mobile app and Nian-DevKit for device firmware and communication protocols.
+[源码与说明](https://github.com/LightningFlashEvE/MultiPad) · [下载应用与固件](https://github.com/LightningFlashEvE/MultiPad/releases/latest) · [桌宠 MCP 工具](https://github.com/LightningFlashEvE/MultiPad/blob/main/docs/pet-mcp.md)
 
-[架构 / Architecture](https://github.com/LightningFlashEvE/case-studies/blob/main/nian/architecture.md) · [数据流 / Data flow](https://github.com/LightningFlashEvE/case-studies/blob/main/nian/data-flow.md) · [工程复盘 / Engineering lessons](https://github.com/LightningFlashEvE/case-studies/blob/main/nian/lessons.md)
+## 更多项目
 
-### MultiPad · 效率键盘 / Programmable Keypad
-
-一块带 8 个可编程按键、3 个旋钮、1 块彩屏和 2 块 OLED 的桌面键盘。工作模式支持多层快捷键和电脑性能监测，养宠模式在 STM32 固件上运行桌宠，可通过 USB 在 Windows 软件里配置和互动。
-
-A desktop keypad with eight programmable keys, three rotary encoders, one color display, and two OLEDs. Work mode supports layered shortcuts and PC performance monitoring. Pet mode runs on the STM32 firmware and can be configured and controlled from the Windows app over USB.
-
-[查看源码与使用说明 / Source and guide](https://github.com/LightningFlashEvE/MultiPad)
-
-### 其他代表作品 / More Selected Work
-
-[查看全部公开工程案例 / Browse all public case studies](https://github.com/LightningFlashEvE/case-studies)
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/LightningFlashEvE/dispenser-ai"><img src="assets/dispenser.svg" width="100%" alt="dispenser-ai — Edge AI and industrial automation"></a>
-<h3><a href="https://github.com/LightningFlashEvE/dispenser-ai">AI 自动配药系统 ↗</a></h3>
-<p>在 Jetson 上连接本地语音 AI、结构化任务、规则校验与设备控制。</p>
-<p>Local AI meets industrial workflows, with user confirmation and rule validation before control execution.</p>
-<p><code>Jetson</code> <code>Qwen</code> <code>FastAPI</code> <code>MCP</code></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/LightningFlashEvE/case-studies/tree/main/inkseat"><img src="assets/inkseat.svg" width="100%" alt="InkSeat — Cloud-managed low-power E-Ink displays"></a>
-<h3><a href="https://github.com/LightningFlashEvE/case-studies/tree/main/inkseat">InkSeat · 墨席 ↗</a></h3>
-<p>低功耗彩色墨水屏桌牌，连接嵌入式固件、模板编辑器与云端服务。</p>
-<p>Cloud-managed E-Ink desk signs, from embedded firmware to browser-based content design and distribution.</p>
-<p><code>ESP32</code> <code>E-Ink</code> <code>IoT</code> <code>Docker</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/LightningFlashEvE/case-studies/tree/main/shiyin-ai-meeting-notes"><img src="assets/shiyin.svg" width="100%" alt="Shiyin AI — Meeting transcription and summaries"></a>
-<h3><a href="https://github.com/LightningFlashEvE/case-studies/tree/main/shiyin-ai-meeting-notes">Shiyin AI · 拾音 ↗</a></h3>
-<p>实时转写、本地发言人识别与会议总结。录音和声纹本地存储，转写与总结使用云端 API。</p>
-<p>A Windows meeting app with local speaker identification and recording storage, plus cloud transcription and summaries.</p>
-<p><code>Electron</code> <code>Speech AI</code> <code>LLM</code> <code>SQLite</code></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/LightningFlashEvE/ai-driven-smart-house-hunting"><img src="assets/house.svg" width="100%" alt="AI House Hunting — Maps and intelligent listing analysis"></a>
-<h3><a href="https://github.com/LightningFlashEvE/ai-driven-smart-house-hunting">AI 智能看房 ↗</a></h3>
-<p>以地图为核心，整合 AI 房源分析、多位置通勤圈与地铁线路。</p>
-<p>Map-based rental search with AI-assisted listing analysis, commute areas, and subway routes.</p>
-<p><code>JavaScript</code> <code>Maps</code> <code>LLM</code> <code>Docker</code></p>
-</td>
-</tr>
-</table>
-
-<br>
-
-<a id="project-index"></a>
-## 02 / Project Index · 更多项目
-
-### 设备采集与工业软件 · Data Acquisition & Industrial Software
-
-| 项目 · Project | 简介 · Overview |
-| :--- | :--- |
-| [双路摄像头采集系统 / Dual-Camera Capture](https://github.com/LightningFlashEvE/case-studies/tree/main/dual-camera-capture) | 第一人称与俯视双路 4K 采集、同步标注、实验包与 NAS 校验上传。<br>Dual-view 4K capture, synchronized annotations, experiment packaging, and verified NAS uploads. |
-| [高通量钙钛矿配药控制 / Perovskite Dispensing Control](https://github.com/LightningFlashEvE/high-throughput-perovskite-medication-system) | 面向高通量配药设备的 C++ / Qt 控制软件，包含工艺流程可视化与设备交互模块。<br>C++ / Qt software for high-throughput dispensing equipment, with workflow visualization and device interaction modules. |
-| [ESP32 LED Control](https://github.com/LightningFlashEvE/esp32-led-control) | 基于 ESP-IDF 的 Wi-Fi 热点与 Web LED 控制，支持浏览器操作和状态显示。<br>An ESP-IDF Wi-Fi access point and web interface for LED control and status feedback. |
-
-### 工程工具与互动实验 · Engineering Tools & Interactive Projects
-
-| 项目 · Project | 简介 · Overview |
-| :--- | :--- |
-| [EasyEDA Circuit Skill](https://github.com/LightningFlashEvE/light-easyeda-circuit-skill) | 个人 EasyEDA 电路设计工作流 Skill。<br>A personal skill for circuit design workflows in EasyEDA. |
-| [弹幕猜词 / Guess Danmaku Game](https://github.com/LightningFlashEvE/guess-danmaku-game) | 基于语义相似度的弹幕猜词直播互动游戏。<br>A livestream word-guessing game driven by semantic similarity. |
-| [仙凡录数值平衡 / Xianfanlu Balance](https://github.com/LightningFlashEvE/xianfanlu-balance) | 游戏数值平衡评估项目。<br>A project for evaluating game balance and progression systems. |
-| [仙侠 RPG / XianxiaRPG](https://github.com/LightningFlashEvE/XianxiaRPG) | 使用 Unity 构建的仙侠 RPG 游戏项目。<br>A xianxia role-playing game project built with Unity. |
-
-<br>
-
-<a id="toolkit"></a>
-## 03 / Engineering Toolkit · 技术能力
-
-**Electronics → Firmware → Connectivity → Applications & AI → Deployment**
+| 项目 | 做了什么 |
+| --- | --- |
+| [AI 自动配料](https://github.com/LightningFlashEvE/dispenser-ai) | Jetson 把语音指令转成配料任务，经人工确认和规则校验后再交给设备。 |
+| [墨席 · InkSeat](https://github.com/LightningFlashEvE/case-studies/tree/main/inkseat) | 从浏览器向低功耗彩色墨水屏桌牌分发内容，核对屏幕是否已刷新。 |
+| [双路采集](https://github.com/LightningFlashEvE/case-studies/tree/main/dual-camera-capture) | 对齐第一视角、俯视画面和实验标注，打包上传到 NAS 后校验文件。 |
+| [拾音 · Shiyin AI](https://github.com/LightningFlashEvE/case-studies/tree/main/shiyin-ai-meeting-notes) | Windows 会议助手在本地识别说话人，调用云端服务转写和总结。 |
+| [Speaking Coach](https://github.com/LightningFlashEvE/speaking-coach) | 用英语模拟面试、点单等场景，边聊边看字幕，结束后查看表达建议。 |
+| [AI 智能看房](https://github.com/LightningFlashEvE/ai-driven-smart-house-hunting) | 在地图上对比房源、多个目的地的通勤范围和地铁线路。 |
 
 <details>
-<summary><b>展开完整技术栈 / Explore the full toolkit</b></summary>
+<summary><b>硬件工具、工业软件与互动实验</b></summary>
 
-| 方向 · Area | 技术与能力 · Technologies & Capabilities |
-| :--- | :--- |
-| **嵌入式与电路 · Embedded & Electronics** | ESP32 / STM32 / Nordic · C/C++ · Embedded Linux · 原理图与 PCB / Schematic & PCB design · 传感器与低功耗 / Sensors & low-power systems |
-| **设备通信与控制 · Connectivity & Control** | BLE / Wi-Fi · UART / SPI / I²C · RS485 / RS232 / CAN · Modbus / MQTT / TCP/IP · 电机与执行器 / Motors & actuators |
-| **AI 与边缘计算 · AI & Edge Computing** | NVIDIA Jetson · Local LLMs · ASR / TTS · Computer Vision · AI Agents · MCP Servers & Tools |
-| **应用与后端 · Applications & Backend** | Python · JavaScript / TypeScript · FastAPI · Vue · Flutter · Qt · REST / WebSocket · SQLite / PostgreSQL |
-| **原型与部署 · Prototyping & Deployment** | 3D 打印 / 3D printing · 机械原型 / Mechanical prototyping · PCB / SMT · 系统联调 / System integration · Docker · Linux |
+- **电路与联网**　[EasyEDA 电路设计工作流](https://github.com/LightningFlashEvE/light-easyeda-circuit-skill) · [ESP32 安卓配网](https://github.com/LightningFlashEvE/esp32-provisioning-app) · [网页控制 LED](https://github.com/LightningFlashEvE/esp32-led-control)
+- **仪器控制**　[高通量钙钛矿配料控制](https://github.com/LightningFlashEvE/high-throughput-perovskite-medication-system) · [固体加料称重调试](https://github.com/LightningFlashEvE/case-studies/blob/main/powder-testing/architecture.md)
+- **互动实验**　[弹幕猜词](https://github.com/LightningFlashEvE/guess-danmaku-game) · [仙凡录数值平衡](https://github.com/LightningFlashEvE/xianfanlu-balance) · [修仙录](https://github.com/LightningFlashEvE/XiuxianLu) · [仙侠 RPG](https://github.com/LightningFlashEvE/XianxiaRPG)
 
 </details>
 
-<br>
+## 技术与合作
 
-## 04 / Let's Build · 合作交流
+- **硬件与固件**　原理图与 PCB、机械原型、ESP32、STM32、Nordic、C/C++、嵌入式 Linux
+- **通信与控制**　BLE、Wi-Fi、UART、SPI、I²C、RS485、CAN、Modbus、MQTT
+- **边缘 AI 与应用**　Jetson、语音识别与合成、本地大模型、MCP、Flutter、Qt、TypeScript、Python、FastAPI、Docker
 
-**AI 硬件 MVP · 智能设备 · 工业自动化 · 软硬件一体化原型**
+欢迎交流 AI 硬件原型、设备联调和工业自动化。具体项目的问题和想法，可以直接在对应仓库提 Issue。
 
-从使用场景和约束出发，用完整原型验证关键假设，让各层协同工作，并通过设备反馈与清晰的状态管理支持联调。
-
-I start with the use case, validate assumptions with integrated prototypes, and make system behavior observable through device feedback and clear states.
-
-欢迎产品原型与技术合作交流。<br>
-Open to focused collaborations on AI hardware, embedded systems, and device-connected applications.
-
-<br>
-
-<p align="center"><sub>WRIGHT &nbsp; / &nbsp; HARDWARE × SOFTWARE × INTELLIGENCE</sub><br><b>把系统真正跑通。 / Make it work.</b></p>
+[全部公开仓库](https://github.com/LightningFlashEvE?tab=repositories&type=public) · [工程案例与技术取舍](https://github.com/LightningFlashEvE/case-studies)

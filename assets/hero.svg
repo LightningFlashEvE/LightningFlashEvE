@@ -1,20 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1136" height="360" viewBox="0 0 1136 360" fill="none" role="img" aria-labelledby="title">
-<title id="title">Wright — AI Hardware &amp; Embedded Systems Engineer. From idea to a working system.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360"
+     viewBox="0 0 1200 360" fill="none" role="img" aria-labelledby="title">
+<title id="title">Wright · AI Hardware &amp; Embedded Systems</title>
+<style>
+  :root { --paper:#f4f2ec;--ink:#171c23;--note:#414c53;--grid:#d7d5ce;--trace:#b1b6b4;--contact:#868d8f; }
+  @media (prefers-color-scheme:dark) { :root { --paper:#151c24;--ink:#fffaf1;--note:#c4ced6;--grid:#35414d;--trace:#485c6a;--contact:#7d94a0; } }
+</style>
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1136" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#151B20"/><stop offset="1" stop-color="#080D11"/></linearGradient>
-<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.8" fill="#56616A" opacity="0.24"/></pattern>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.25" fill="var(--grid)"/>
+  </pattern>
+  <linearGradient id="metal" x2=".35" y2="1">
+    <stop stop-color="#555f69"/><stop offset="1" stop-color="#1c222a"/>
+  </linearGradient>
+  <linearGradient id="copper" x2=".65" y2="1">
+    <stop stop-color="#ffb152"/><stop offset=".5" stop-color="#ff7b36"/><stop offset="1" stop-color="#ff5426"/>
+  </linearGradient>
+  <filter id="blur" x="-50%" y="-100%" width="200%" height="300%">
+    <feGaussianBlur stdDeviation="7"/>
+  </filter>
+  <clipPath id="edge"><rect width="1200" height="360" rx="20"/></clipPath>
 </defs>
-<rect width="1136" height="360" rx="16" fill="url(#bg)"/>
-<rect x="690" y="24" width="420" height="300" fill="url(#dots)"/>
-<path d="M48 41H82" stroke="#E7A776" stroke-width="3"/>
-<text x="96" y="46" fill="#B6BFC5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" letter-spacing="2">WRIGHT / ENGINEERING PORTFOLIO</text><text x="44" y="153" fill="#F4F0E9" font-family="Arial, Helvetica, sans-serif" font-size="100" font-weight="600" letter-spacing="-5">WRIGHT</text><text x="48" y="207" fill="#E7A776" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="400" letter-spacing="-0.5">Hardware. Software. Intelligence.</text><text x="48" y="246" fill="#AEB9C1" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" letter-spacing="0">From idea to a working system.</text><path d="M48 285H658" stroke="#354049"/><text x="48" y="318" fill="#C6CFD5" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" letter-spacing="1.5">AI HARDWARE</text><text x="207" y="318" fill="#C6CFD5" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" letter-spacing="1.5">EMBEDDED SYSTEMS</text><text x="426" y="318" fill="#C6CFD5" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" letter-spacing="1.5">MVP DEVELOPMENT</text><g stroke-linejoin="round">
-<path d="M748 244L894 172L1040 244L894 318Z" fill="#111C24" stroke="#354A58"/>
-<path d="M748 195L894 123L1040 195L894 269Z" fill="#172630" stroke="#597381"/>
-<path d="M748 146L894 74L1040 146L894 220Z" fill="#243A43" stroke="#9BB9BE"/>
-<path d="M804 146L894 102L984 146L894 192Z" fill="#17262D" stroke="#63868B"/>
-<path d="M862 146L894 130L926 146L894 162Z" fill="#E7A776" stroke="#F5D1AA"/>
-<path d="M748 146V244M894 220V318M1040 146V244" stroke="#526C78" stroke-dasharray="3 6"/>
-<path d="M926 146H1060V94H1090M862 146H729V96H700M894 162V245" stroke="#E7A776" stroke-width="1.5"/>
-<circle cx="1090" cy="94" r="4" fill="#E7A776"/><circle cx="700" cy="96" r="4" fill="#E7A776"/><circle cx="894" cy="245" r="4" fill="#E7A776"/>
+<g clip-path="url(#edge)" stroke-linejoin="round" stroke-linecap="round">
+<rect width="1200" height="360" fill="var(--paper)"/>
+<defs>
+  <g id="tracks"><path d="M-18 -120v-48l-47 -47v-134 M-36 -120v-44l-47 -47v-59 M-54 -120v-37l-47 -47v-129 M-72 -120v-31l-47 -47v-40 M-90 -120v-25l-47 -47v-135 M-108 -120v-17l-47 -47v-30 M0 -120v-84l26 -26v-129 M18 -120v-77l26 -26v-40 M36 -120v-70l26 -26v-150 M54 -120v-63l26 -26v-31 M72 -120v-56l26 -26v-146 M90 -120v-48l26 -26v-25 M108 -120v-41l26 -26v-143" stroke="var(--trace)" stroke-width="2.4"/><circle cx="-83" cy="-270" r="5.5" stroke="var(--contact)" stroke-width="3" fill="var(--paper)"/><circle cx="-119" cy="-238" r="5.5" stroke="var(--contact)" stroke-width="3" fill="var(--paper)"/><circle cx="-155" cy="-214" r="5.5" stroke="var(--contact)" stroke-width="3" fill="var(--paper)"/><circle cx="44" cy="-263" r="5.5" stroke="var(--contact)" stroke-width="3" fill="var(--paper)"/><circle cx="80" cy="-240" r="5.5" stroke="var(--contact)" stroke-width="3" fill="var(--paper)"/><circle cx="116" cy="-219" r="5.5" stroke="var(--contact)" stroke-width="3" fill="var(--paper)"/><path d="M-168 -170h-6v-6h6zM-183 -170h-6v-6h6zM-168 -185h-6v-6h6z" fill="var(--contact)"/></g>
+  <g id="pins">
+    <path d="M-106 -132v21" stroke="#141b22" stroke-width="11"/>
+    <path d="M-107 -135v22" stroke="#aba99e" stroke-width="9"/>
+    <path d="M-110 -135v21" stroke="#e9e4d8" stroke-width="2.5"/>
+  </g>
+  <linearGradient id="fade">
+    <stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/>
+  </linearGradient>
+  <mask id="reveal"><rect x="547" width="183" height="360" fill="url(#fade)"/><path d="M730 0H1200V360H730Z" fill="white"/></mask>
+</defs>
+<g mask="url(#reveal)">
+  <rect width="1200" height="360" fill="url(#dots)"/>
+  <g transform="matrix(.99 .51 -.99 .51 906 200)">
+    <use href="#tracks"/><use href="#tracks" transform="rotate(90)"/>
+    <use href="#tracks" transform="rotate(180)"/><use href="#tracks" transform="rotate(270)"/>
+    <path d="M36 -120v-70l26 -26v-150M-120 54h-37l-47 47h-129M18 120v48l47 47v134"
+          stroke="#ff7133" stroke-width="3.8"/>
+    <rect x="-126" y="-126" width="270" height="270" rx="22" fill="#080d13" opacity=".4" filter="url(#blur)"/>
+  </g>
+</g>
+<g transform="matrix(.99 .51 -.99 .51 906 196)">
+<rect x="-128" y="-128" width="256" height="256" rx="17" fill="#202730" stroke="#101a22" stroke-width="3"/>
+</g>
+<g transform="matrix(.99 .51 -.99 .51 906 187)">
+<rect x="-128" y="-128" width="256" height="256" rx="17" fill="#39444d" stroke="#75838b" stroke-width="2"/>
+<g transform="rotate(0)">
+<use href="#pins" x="0"/>
+<use href="#pins" x="18"/>
+<use href="#pins" x="36"/>
+<use href="#pins" x="54"/>
+<use href="#pins" x="72"/>
+<use href="#pins" x="90"/>
+<use href="#pins" x="108"/>
+<use href="#pins" x="126"/>
+<use href="#pins" x="144"/>
+<use href="#pins" x="162"/>
+<use href="#pins" x="180"/>
+<use href="#pins" x="198"/>
+<use href="#pins" x="216"/>
+</g>
+<g transform="rotate(90)">
+<use href="#pins" x="0"/>
+<use href="#pins" x="18"/>
+<use href="#pins" x="36"/>
+<use href="#pins" x="54"/>
+<use href="#pins" x="72"/>
+<use href="#pins" x="90"/>
+<use href="#pins" x="108"/>
+<use href="#pins" x="126"/>
+<use href="#pins" x="144"/>
+<use href="#pins" x="162"/>
+<use href="#pins" x="180"/>
+<use href="#pins" x="198"/>
+<use href="#pins" x="216"/>
+</g>
+<g transform="rotate(180)">
+<use href="#pins" x="0"/>
+<use href="#pins" x="18"/>
+<use href="#pins" x="36"/>
+<use href="#pins" x="54"/>
+<use href="#pins" x="72"/>
+<use href="#pins" x="90"/>
+<use href="#pins" x="108"/>
+<use href="#pins" x="126"/>
+<use href="#pins" x="144"/>
+<use href="#pins" x="162"/>
+<use href="#pins" x="180"/>
+<use href="#pins" x="198"/>
+<use href="#pins" x="216"/>
+</g>
+<g transform="rotate(270)">
+<use href="#pins" x="0"/>
+<use href="#pins" x="18"/>
+<use href="#pins" x="36"/>
+<use href="#pins" x="54"/>
+<use href="#pins" x="72"/>
+<use href="#pins" x="90"/>
+<use href="#pins" x="108"/>
+<use href="#pins" x="126"/>
+<use href="#pins" x="144"/>
+<use href="#pins" x="162"/>
+<use href="#pins" x="180"/>
+<use href="#pins" x="198"/>
+<use href="#pins" x="216"/>
+</g>
+</g>
+<g transform="matrix(.99 .51 -.99 .51 906 178)">
+<rect x="-115" y="-115" width="230" height="230" rx="12" fill="#141920"/>
+<rect x="-124" y="-124" width="230" height="230" rx="12" fill="url(#metal)" stroke="#67737b" stroke-width="2"/>
+<rect x="-111" y="-111" width="204" height="204" rx="7" stroke="#7c8891" stroke-width="1.4"/>
+<circle cx="-100" cy="82" r="5" fill="#ffe3ad"/>
+<path d="M-97 -85h26v-10h-26zM-63 -85h10v-10h-10zM69 79h13V66" fill="#cbd0cb"/>
+<rect x="-89" y="-89" width="160" height="160" rx="15" fill="#12191f" stroke="#11181e" stroke-width="7"/>
+<rect x="-93" y="-93" width="160" height="160" rx="14" fill="#c04119" stroke="#f97834" stroke-width="2"/>
+<rect x="-102" y="-102" width="160" height="160" rx="14" fill="url(#copper)" stroke="#ffb870" stroke-width="2.5"/>
+<path transform="translate(-22 -22)" d="M-61 -39H-36L-24 9L-11 -39H10L23 9L35 -39H60L37 39H12L0 -4L-13 39H-38Z" fill="#1a2027"/>
+</g>
+<path d="M62 54l9 -20h10l-9 20zm16 0 9 -20h10l-9 20zm16 0 9 -20h10l-9 20z" fill="#f86429"/>
+<text x="130" y="51" fill="var(--note)" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="19" font-weight="600" letter-spacing="2.5">LIGHTNINGFLASHEVE</text>
+<text x="53" y="225" fill="var(--ink)" font-family="Arial, Helvetica, sans-serif" font-size="162" font-weight="700" letter-spacing="-9.2">Wright</text>
+<text x="63" y="309" fill="var(--note)" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="500" letter-spacing="-0.6">AI Hardware &amp; Embedded Systems</text>
 </g>
 </svg>

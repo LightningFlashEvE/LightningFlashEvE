@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="300"
+     viewBox="0 0 440 300" fill="none" role="img" aria-labelledby="title">
+<title id="title">AI Engineering</title>
+<style>
+  :root { --paper:#ffebdc;--grid:#eacbb7;--ink:#19212a; }
+  @media (prefers-color-scheme:dark) { :root { --paper:#382820;--grid:#674738;--ink:#f8f8f6; } }
+</style>
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.25" fill="var(--grid)"/>
+  </pattern>
+  <linearGradient id="metal" x2=".35" y2="1">
+    <stop stop-color="#555f69"/><stop offset="1" stop-color="#1c222a"/>
+  </linearGradient>
+  <linearGradient id="copper" x2=".65" y2="1">
+    <stop stop-color="#ffb152"/><stop offset=".5" stop-color="#ff7b36"/><stop offset="1" stop-color="#ff5426"/>
+  </linearGradient>
+  <filter id="blur" x="-50%" y="-100%" width="200%" height="300%">
+    <feGaussianBlur stdDeviation="7"/>
+  </filter>
+  <clipPath id="edge"><rect width="440" height="300" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#edge)" stroke-linejoin="round" stroke-linecap="round">
+<rect width="440" height="300" fill="var(--paper)"/>
+<rect width="440" height="300" fill="url(#dots)"/>
+
+<g transform="translate(220 114) scale(.94) rotate(-9)">
+  <rect x="-124" y="-53" width="248" height="153" rx="20" fill="#452217" opacity=".26" filter="url(#blur)"/>
+  <rect x="-133" y="-64" width="266" height="154" rx="19" fill="#bd643e"/>
+  <rect x="-133" y="-70" width="266" height="154" rx="19" fill="#ff8a4c" stroke="#fbac7d" stroke-width="2"/>
+  <rect x="-133" y="-77" width="266" height="154" rx="19" fill="#171d24"/>
+  <rect x="-133" y="-84" width="266" height="154" rx="19" fill="url(#metal)" stroke="#717879" stroke-width="2"/>
+  <rect x="-121" y="-50" width="242" height="108" rx="9" fill="#151b22"/>
+  <circle cx="-108" cy="-67" r="5" fill="#ff8349"/>
+  <circle cx="-91" cy="-67" r="5" fill="#f1c475"/>
+  <circle cx="-74" cy="-67" r="5" fill="#89c4b9"/>
+  <path d="M56 -66h48" stroke="#9ca5ae" stroke-width="5"/>
+  <path d="M-96 5H96" stroke="#efede4" stroke-width="5"/>
+  <path d="M-78 5c27 0 23 -32 49 -32h53c26 0 22 32 50 32" stroke="#ff884f" stroke-width="5"/>
+  <path d="M-78 5c27 0 23 32 49 32h53c26 0 22 -32 50 -32" stroke="#81cebe" stroke-width="5"/>
+  <g stroke="#151b22" stroke-width="4">
+    <circle cx="-90" cy="5" r="12" fill="#f4f1ea"/>
+    <circle cy="-27" r="11" fill="#ff884f"/><circle cy="5" r="11" fill="#f4f1ea"/>
+    <circle cy="37" r="11" fill="#81cebe"/>
+    <circle cx="89" cy="5" r="23" fill="url(#copper)"/>
+  </g>
+  <path d="M80 5l6 6 12 -13" stroke="#181e28" stroke-width="5"/>
+</g>
+<text x="24" y="271" fill="var(--ink)" font-family="Arial, Helvetica, sans-serif" font-size="41" font-weight="700" letter-spacing="-1.4">AI Engineering</text>
+<path d="M386 268l27 -27m-23 0h23v23" stroke="var(--ink)" stroke-width="4"/>
+</g>
+</svg>
