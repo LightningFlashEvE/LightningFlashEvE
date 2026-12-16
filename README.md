@@ -2,8 +2,8 @@
 
 <p align="center">
   <b>简体中文</b> / <a href="https://github.com/LightningFlashEvE/LightningFlashEvE/blob/main/README.en.md">English</a>
-  · <a href="#更多项目">更多项目</a>
-  · <a href="https://github.com/LightningFlashEvE/case-studies">工程复盘</a>
+  · <a href="#user-content-更多项目">更多项目</a>
+  · <a href="https://github.com/LightningFlashEvE/case-studies">案例</a>
 </p>
 
 我是 **Wright**。我设计电路、写固件，也开发配套的 AI 应用。最近，我把和多个 AI 一起维护代码库的经验整理成了一套项目模板。
