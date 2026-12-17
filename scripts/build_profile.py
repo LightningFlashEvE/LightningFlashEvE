@@ -119,10 +119,18 @@ def hero():
     layers += [
         '<path d="M62 54l9 -20h10l-9 20zm16 0 9 -20h10l-9 20zm16 0 9 -20h10l-9 20z" fill="#f86429"/>',
         label(130, 51, "LIGHTNINGFLASHEVE", 19, font=MONO, weight=600, space=2.5, color="var(--note)"),
-        label(53, 225, "Wright", 162, space=-9.2),
-        label(63, 309, "AI Hardware & Embedded Systems", 31, weight=500, space=-.6, color="var(--note)"),
+        label(53, 212, "Wright", 162, space=-9.2),
+        label(63, 285, "AI Full-Stack Engineer", 30, weight=600, space=-.5, color="var(--ink)"),
+        label(63, 319, "Embedded Systems · Edge Computing · Smart Hardware", 18, weight=500, space=-.1, color="var(--note)"),
     ]
-    write_art("hero", 1200, 360, "Wright · AI Hardware & Embedded Systems", palette, "\n".join(layers))
+    write_art(
+        "hero",
+        1200,
+        360,
+        "Wright · AI Full-Stack Engineer · Embedded Systems, Edge Computing & Smart Hardware",
+        palette,
+        "\n".join(layers),
+    )
 
 
 def tile(name, title, colors, drawing):

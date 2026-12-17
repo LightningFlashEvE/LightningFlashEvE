@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360"
      viewBox="0 0 1200 360" fill="none" role="img" aria-labelledby="title">
-<title id="title">Wright · AI Hardware &amp; Embedded Systems</title>
+<title id="title">Wright · AI Full-Stack Engineer · Embedded Systems, Edge Computing &amp; Smart Hardware</title>
 <style>
   :root { --paper:#f4f2ec;--ink:#171c23;--note:#414c53;--grid:#d7d5ce;--trace:#b1b6b4;--contact:#868d8f; }
   @media (prefers-color-scheme:dark) { :root { --paper:#151c24;--ink:#fffaf1;--note:#c4ced6;--grid:#35414d;--trace:#485c6a;--contact:#7d94a0; } }
@@ -123,7 +123,8 @@
 </g>
 <path d="M62 54l9 -20h10l-9 20zm16 0 9 -20h10l-9 20zm16 0 9 -20h10l-9 20z" fill="#f86429"/>
 <text x="130" y="51" fill="var(--note)" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="19" font-weight="600" letter-spacing="2.5">LIGHTNINGFLASHEVE</text>
-<text x="53" y="225" fill="var(--ink)" font-family="Arial, Helvetica, sans-serif" font-size="162" font-weight="700" letter-spacing="-9.2">Wright</text>
-<text x="63" y="309" fill="var(--note)" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="500" letter-spacing="-0.6">AI Hardware &amp; Embedded Systems</text>
+<text x="53" y="212" fill="var(--ink)" font-family="Arial, Helvetica, sans-serif" font-size="162" font-weight="700" letter-spacing="-9.2">Wright</text>
+<text x="63" y="285" fill="var(--ink)" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600" letter-spacing="-0.5">AI Full-Stack Engineer</text>
+<text x="63" y="319" fill="var(--note)" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="500" letter-spacing="-0.1">Embedded Systems · Edge Computing · Smart Hardware</text>
 </g>
 </svg>

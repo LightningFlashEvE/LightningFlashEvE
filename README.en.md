@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Wright · AI Hardware and Embedded Systems Engineer">
+<img src="assets/hero.svg" width="100%" alt="Wright · AI Full-Stack Engineer · Embedded Systems, Edge Computing & Smart Hardware">
 
 <p align="center">
   <a href="https://github.com/LightningFlashEvE">简体中文</a> / <b>English</b>
@@ -6,7 +6,7 @@
   · <a href="https://github.com/LightningFlashEvE/case-studies">Notes</a>
 </p>
 
-I’m **Wright**. I design circuit boards, write firmware and build AI apps for the devices I work on. I’ve turned my workflow for developing with multiple AI agents into a project template.
+I’m **Wright**, an AI full-stack engineer focused on embedded systems, edge computing, and smart hardware. I handle full-stack R&D, technical architecture, and hardware-software system integration for AI smart products — bringing AI into real-world applications from feasibility validation and prototyping through product iteration. Recently, I also turned my workflow for developing with multiple AI agents into a project template.
 
 <p align="center">
   <a href="https://github.com/LightningFlashEvE/AI-Engineering-Template/blob/main/README.en.md"><img width="32%" src="assets/engineering.svg" alt="AI Engineering Template · Read the guide to multi-agent development"></a>
@@ -56,8 +56,8 @@ Eight keys and three knobs double as shortcuts and pet controls. Press a key to 
 
 - **Hardware and firmware** · PCB design, mechanical prototypes, ESP32, STM32, Nordic, C/C++, embedded Linux
 - **Connectivity and control** · BLE, Wi-Fi, UART, SPI, I²C, RS485, CAN, Modbus, MQTT
-- **Edge AI and apps** · Jetson, speech recognition and synthesis, local LLMs, MCP, Flutter, Qt, TypeScript, Python, FastAPI, Docker
+- **Edge computing and AI apps** · Jetson, speech recognition and synthesis, local LLMs, MCP, Flutter, Qt, TypeScript, Python, FastAPI, Docker
 
-I’m open to collaborating on AI hardware prototypes, device integration and industrial automation. For project questions or ideas, open an issue in the relevant repository.
+I’m open to collaborating on AI smart product R&D, hardware-software system integration, edge computing deployment, and industrial automation. For project questions or ideas, open an issue in the relevant repository.
 
 [All public repositories](https://github.com/LightningFlashEvE?tab=repositories&type=public) · [Engineering case studies](https://github.com/LightningFlashEvE/case-studies)

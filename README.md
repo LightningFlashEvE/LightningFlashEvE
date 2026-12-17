@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Wright · AI 硬件与嵌入式系统工程师">
+<img src="assets/hero.svg" width="100%" alt="Wright · AI 全栈工程师 · 嵌入式系统、边缘计算与智能硬件">
 
 <p align="center">
   <b>简体中文</b> / <a href="https://github.com/LightningFlashEvE/LightningFlashEvE/blob/main/README.en.md">English</a>
@@ -6,7 +6,7 @@
   · <a href="https://github.com/LightningFlashEvE/case-studies">案例</a>
 </p>
 
-我是 **Wright**。我设计电路、写固件，也开发配套的 AI 应用。最近，我把和多个 AI 一起维护代码库的经验整理成了一套项目模板。
+我是 **Wright**，AI 全栈工程师，专注于嵌入式系统、边缘计算与智能硬件。负责 AI 智能产品的全栈研发、技术架构设计及软硬件系统集成，推动人工智能技术在实际业务场景中的产品化落地，覆盖从技术可行性验证、原型开发到产品迭代的完整研发流程。最近，我也把和多个 AI 一起维护代码库的经验整理成了一套项目模板。
 
 <p align="center">
   <a href="https://github.com/LightningFlashEvE/AI-Engineering-Template"><img width="32%" src="assets/engineering.svg" alt="AI Engineering Template · 查看多智能体协作模板"></a>
@@ -56,8 +56,8 @@
 
 - **硬件与固件**　原理图与 PCB、机械原型、ESP32、STM32、Nordic、C/C++、嵌入式 Linux
 - **通信与控制**　BLE、Wi-Fi、UART、SPI、I²C、RS485、CAN、Modbus、MQTT
-- **边缘 AI 与应用**　Jetson、语音识别与合成、本地大模型、MCP、Flutter、Qt、TypeScript、Python、FastAPI、Docker
+- **边缘计算与 AI 应用**　Jetson、语音识别与合成、本地大模型、MCP、Flutter、Qt、TypeScript、Python、FastAPI、Docker
 
-欢迎交流 AI 硬件原型、设备联调和工业自动化。具体项目的问题和想法，可以直接在对应仓库提 Issue。
+欢迎交流 AI 智能产品全栈研发、软硬件系统集成、边缘计算落地与工业自动化。具体项目的问题和想法，可以直接在对应仓库提 Issue。
 
 [全部公开仓库](https://github.com/LightningFlashEvE?tab=repositories&type=public) · [工程案例与技术取舍](https://github.com/LightningFlashEvE/case-studies)
